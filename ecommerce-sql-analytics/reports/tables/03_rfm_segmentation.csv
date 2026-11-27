@@ -1,0 +1,7 @@
+segment,customers,pct_customers,avg_recency_days,avg_orders,revenue,pct_revenue
+Needs attention,717,25.3,221.0,2.0,5166042.0,28.8
+Lost,929,32.8,496.0,1.4,4416988.0,24.6
+New / promising,880,31.0,89.0,1.4,4225110.0,23.6
+At risk,146,5.1,467.0,3.0,1568269.0,8.7
+Loyal,85,3.0,387.0,4.3,1353922.0,7.6
+Champions,78,2.8,71.0,4.4,1195226.0,6.7

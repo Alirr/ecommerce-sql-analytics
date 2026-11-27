@@ -1,0 +1,6 @@
+channel,customers,pct_who_purchased,repeat_rate_pct,orders_per_buyer,revenue_per_customer,total_revenue
+Referral,356,97.2,72.0,2.3,8208.0,2921957.0
+Email,444,96.6,63.2,2.01,6878.0,3053869.0
+Organic,910,94.3,56.1,1.88,6482.0,5898702.0
+Google Ads,463,94.8,49.7,1.69,5004.0,2316814.0
+Facebook Ads,827,92.3,36.0,1.43,4515.0,3734215.0

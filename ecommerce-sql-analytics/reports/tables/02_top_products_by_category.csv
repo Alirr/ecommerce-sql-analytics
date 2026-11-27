@@ -1,0 +1,19 @@
+category,rank_in_category,name,units_sold,revenue,gross_profit,pct_of_category_profit
+Beauty,1,Beauty Item 11,167,185447.0,71887.0,16.0
+Beauty,2,Beauty Item 09,157,210213.0,60121.0,13.4
+Beauty,3,Beauty Item 19,175,150570.0,54145.0,12.1
+Books,1,Books Item 20,314,149325.0,39425.0,16.2
+Books,2,Books Item 16,152,63008.0,24856.0,10.2
+Books,3,Books Item 04,166,65520.0,22028.0,9.1
+Electronics,1,Electronics Item 18,79,1367081.0,441596.0,17.1
+Electronics,2,Electronics Item 14,196,1560164.0,312624.0,12.1
+Electronics,3,Electronics Item 13,172,1319478.0,289026.0,11.2
+Fashion,1,Fashion Item 02,187,546700.0,153813.0,20.4
+Fashion,2,Fashion Item 03,371,266456.0,101732.0,13.5
+Fashion,3,Fashion Item 11,197,174054.0,67674.0,9.0
+Grocery,1,Grocery Item 03,172,130800.0,42908.0,26.7
+Grocery,2,Grocery Item 15,129,39248.0,16286.0,10.1
+Grocery,3,Grocery Item 11,134,53802.0,12664.0,7.9
+Home & Kitchen,1,Home & Kitchen Item 02,179,251590.0,103736.0,14.1
+Home & Kitchen,2,Home & Kitchen Item 06,142,358412.0,92162.0,12.5
+Home & Kitchen,3,Home & Kitchen Item 14,118,235791.0,91005.0,12.3

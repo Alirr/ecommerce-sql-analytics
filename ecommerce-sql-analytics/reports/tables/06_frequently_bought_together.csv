@@ -1,0 +1,11 @@
+product_a,product_b,orders_together,pair_type
+Fashion Item 03,Home & Kitchen Item 16,49,cross-category
+Beauty Item 09,Books Item 20,45,cross-category
+Fashion Item 20,Books Item 15,36,cross-category
+Electronics Item 20,Fashion Item 05,31,cross-category
+Electronics Item 13,Fashion Item 02,29,cross-category
+Electronics Item 14,Fashion Item 01,29,cross-category
+Electronics Item 16,Grocery Item 20,28,cross-category
+Fashion Item 18,Grocery Item 18,25,cross-category
+Home & Kitchen Item 12,Beauty Item 11,25,cross-category
+Fashion Item 11,Beauty Item 04,24,cross-category
